@@ -9,11 +9,11 @@
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-[Demo Video](https://github.com/user-attachments/assets/c3966e74-b960-4289-bc06-189da769a018) · [Architecture](#-architecture) · [Quick Start](#-quick-start) · [API Reference](#-api-reference) · [Known Issues](#-known-issues)
+[Demo Video](https://github.com/user-attachments/assets/d63c28c2-5367-4881-8a7b-058bb5ff3fb3) · [Architecture](#-architecture) · [Quick Start](#-quick-start) · [API Reference](#-api-reference) · [Known Issues](#-known-issues)
 
 </div>
 
-https://github.com/user-attachments/assets/c3966e74-b960-4289-bc06-189da769a018
+https://github.com/user-attachments/assets/d63c28c2-5367-4881-8a7b-058bb5ff3fb3
 
 ---
 
